@@ -1,7 +1,9 @@
 {
 	"name": "@fxyz/graph-contract",
 	"version": "0.1.0",
-	"private": true,
+	"publishConfig": {
+		"access": "public"
+	},
 	"type": "module",
 	"description": "Graph-contract — the identity/payload contract every graph layer signs. Audience-scoped GraphRef ids, id-keyed positions, versioned tier payloads, closed honesty enums (provenance · MeasureKind · settlementState · tokenLayer), and a single per-audience serializer choke point. Zero runtime dependencies; importable by server resolvers, the graph engine, and any other rendering layer alike. Nothing above this contract may fork node identity again.",
 	"main": "dist/index.cjs",
