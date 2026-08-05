@@ -66,7 +66,7 @@
 		"@swc/jest": "^0.2.39",
 		"@types/jest": "^30.0.0",
 		"@types/node": "^22",
-		"@types/react": "^19.2.15",
+		"@types/react": "^19.2.18",
 		"jest": "^30.4.2",
 		"tsup": "^8.5.1",
 		"typescript": "^6.0.3"
